@@ -1,0 +1,4 @@
+*.json text=auto
+*.txt text=auto
+model/tokenizer/merges.txt binary
+model/tokenizer/tokenizer.json binary

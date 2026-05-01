@@ -1,0 +1,38 @@
+# Sensitive files
+.env
+*.key
+*.token
+secrets.yaml
+configs/local_config.yaml
+
+# Model weights and large binaries (MANAGE THESE WITH DVC OR GIT LFS, NOT RAW GIT)
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.h5
+*.onnx
+
+# Checkpoints and training outputs
+checkpoints/
+outputs/
+runs/
+logs/
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# Data (if local, but you might want to track small samples)
+# data/raw/
+# data/processed/

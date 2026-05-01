@@ -1,0 +1,3 @@
+[submodule "external/public-apis"]
+	path = external/public-apis
+	url = https://github.com/public-apis/public-apis

@@ -1,0 +1,19 @@
+# Tokenizer + Text Processing
+tokenizers>=0.15.0
+sentencepiece>=0.2.0
+
+# Core ML / Model Training
+torch>=2.2.0
+numpy>=1.26.0
+tqdm>=4.66.0
+
+# Data Handling
+pandas>=2.1.0
+
+# API & Inference
+fastapi>=0.111.0
+uvicorn>=0.30.0
+
+# Optional but recommended
+transformers>=4.39.0
+accelerate>=0.31.0
